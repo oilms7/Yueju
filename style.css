@@ -31,3 +31,8 @@
 .full-passages .transcript-section h4{color:var(--green);border-color:#cad8cd}.full-passages .transcript-version h5{color:var(--muted)}.full-passages .transcript-version [lang=zh]{color:var(--ink)}.full-passages .transcript-version+.transcript-version{border-color:#cad8cd}
 @media(max-width:620px){.lyric-gallery .scan-grid{grid-template-columns:minmax(0,.8fr) minmax(0,1.5fr);gap:12px}.full-passages{padding:0 17px}.passage-toggle-title{font-size:1rem}.passage-toggle-description{font-size:.75rem}}
 @media print{.lyric-gallery{break-inside:avoid}.lyric-gallery .scan-grid{display:flex}.lyric-gallery figure{width:45%}.full-passages{display:none}}
+.lyric-gallery {
+  max-width: 520px;
+  margin-left: auto;
+  margin-right: auto;
+}
